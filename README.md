@@ -68,6 +68,10 @@ npx want2view codex "ugc ads" # OpenClaw
   <a href="./SUPPORT.md">Support</a>
 </p>
 
+## About WANT2VIEW
+
+[WANT2VIEW](https://want2view.com) is a short-video distribution network: a brand sends one brief, clippers, editors, AI studios and UGC creators publish Shorts on their own YouTube Shorts, TikTok and Reels channels, and the brand pays $1 per 1,000 verified views ([pricing](https://want2view.com/pricing/), [live network](https://want2view.com/network/)). This CLI is the open-source agent interface to WANT2VIEW's research tools. Clippers can also connect their own agent through the [WANT2VIEW Clipper MCP](https://want2view.com/clipper-mcp/).
+
 ## Setup In 60 Seconds
 
 For Codex, copy the one-command setup from WANT2VIEW API Access:
